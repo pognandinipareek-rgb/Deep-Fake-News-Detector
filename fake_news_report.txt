@@ -1,0 +1,19 @@
+FAKE NEWS TEXT DETECTION REPORT
+====================================
+Generated: 2026-07-14 15:27:14
+Verdict: POSSIBLY RELIABLE
+Risk score: 46 / 100
+Confidence: 54.0%
+
+Reasons:
+- Sensational/clickbait terms found: breaking
+- No clear source or attribution was found.
+- No date/year was found, so the claim may be hard to verify.
+- Text is very short, so there is limited evidence to judge reliability.
+
+Important note:
+This is a writing-pattern checker, not a full fact-checking service.
+Always verify serious claims with trusted news sources or official data.
+
+Input text:
+Breaking news sample text
